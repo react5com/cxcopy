@@ -19,7 +19,7 @@ function copyFolderRecursiveSync(source, target, isRoot = true, changedFilePath,
   let files = [];
   const targetFolder = isRoot ? target : path.join(target, path.basename(source));
   if (!fs.existsSync(targetFolder)) {
-    fs.mkdirSync(targetFolder);
+    fs.mkdirSync(targetFolder, { recursive: true });
   }
 
   if (fs.lstatSync(source).isDirectory()) {

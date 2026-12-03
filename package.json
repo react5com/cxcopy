@@ -1,6 +1,6 @@
 {
   "name": "cxcopy",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "description": "Tiny cross-platform folder copy command-line utility (CLI) with watch mode.",
   "keywords": [
     "copy",
@@ -25,9 +25,8 @@
     "index.js",
     "bin/"
   ],
-  "scripts": {
-  },
+  "scripts": {},
   "dependencies": {
-    "chokidar": "^4.0.3"
+    "chokidar": "^6.0.0"
   }
 }
